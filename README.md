@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Diego 👋</h1>
+<p align="center">
+  <b>Software Engineer @ <a href="https://github.com/primait">Prima</a></b> · MSc in Artificial Intelligence · Madrid, Spain 🇪🇸
+</p>
 
-My name is **Diego Vigneron**. I completed my **Degree in Computer Science** as well as my **Master's in Artificial Intelligence** at **Universidad Politécnica de Madrid (UPM)**, and I am currently working at **[Prima](https://github.com/primait)**.
-
-I am passionate about building intelligent systems and solving complex problems with code.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvignerono)
+<p align="center">
+  <a href="https://www.linkedin.com/in/dvignerono"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=diegovoo&style=for-the-badge&color=0A66C2&label=Profile+views" alt="Profile views"/>
+</p>
 
 ---
 
-### 📈 GitHub Stats
+### 🧑‍💻 About me
+
+- 🎓 **BSc in Computer Engineering** + **MSc in Artificial Intelligence** at [UPM](https://www.upm.es/)
+- 💼 Building software at **[Prima](https://github.com/primait)**
+- 🔧 I like self-hosting and squeezing services onto tiny hardware
+- 🏠 I love tinkering with tech at home
+
+### 📈 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=diegovoo&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Diego's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=diegovoo&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=diegovoo&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&hide_rank=true&disable_animations=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=diegovoo&layout=compact&disable_animations=true&theme=github_dark&hide_border=true" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=diegovoo&theme=github-dark-blue&hide_border=true&disable_animations=true" alt="GitHub streak"/>
 </p>
