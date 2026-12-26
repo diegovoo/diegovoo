@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Diego 👋</h1>
 <p align="center">
-  <b>Software Engineer @ <a href="https://github.com/primait">Prima</a></b> · Computer Engineer & Master's in Artificial Intelligence @ UPM · Madrid, Spain 🇪🇸
+  <b>Software Engineer @<a href="https://github.com/primait">Prima</a></b> · Computer Engineer & Master's in Artificial Intelligence @UPM
 </p>
 
 <p align="center">
