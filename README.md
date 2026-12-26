@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Diego 👋</h1>
 <p align="center">
-  <b>Software Engineer @ <a href="https://github.com/primait">Prima</a></b> · MSc in Artificial Intelligence · Madrid, Spain 🇪🇸
+  <b>Software Engineer @ <a href="https://github.com/primait">Prima</a></b> · Computer Engineer & Master's in Artificial Intelligence @ UPM · Madrid, Spain 🇪🇸
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 **BSc in Computer Engineering** + **MSc in Artificial Intelligence** at [UPM](https://www.upm.es/)
+- 🎓 **Bachelor's in Computer Engineering** + **Master's in Artificial Intelligence** at [Universidad Politécnica de Madrid (UPM)](https://www.upm.es/)
 - 💼 Building software at **[Prima](https://github.com/primait)**
 - 🔧 I like self-hosting and squeezing services onto tiny hardware
 - 🏠 I love tinkering with tech at home
